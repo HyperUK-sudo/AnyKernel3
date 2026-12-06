@@ -1,4 +1,0 @@
-Changelog:
-- Added kernel-level WireGuard support and additional networking features.
-- Partly fixed Novatek touchscreen crash
-- Enabled USB Ethernet Gadget configurations.
