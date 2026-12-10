@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=Sashimi-Next Kernel V2.5 by DaniCcimo
+kernel.string=Sashimi-Next Kernel V2.1 by DaniCcimo
 do.devicecheck=1
 do.modules=0
 do.systemless=1
